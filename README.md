@@ -29,15 +29,8 @@ Registro o que aprendo para consolidar meus conhecimentos e facilitar consultas 
 </picture>
 </p>
 
-<h2 align="center">Notas</h2>
-
-<h3 align="center"><a href="https://obscvraa.github.io/">Writeups &amp; Guias</a></h3>
-
-<p align="center">Writeups de laboratórios escritos por mim e guias de estudo desenvolvidos com apoio de pesquisa e IA.</p>
-
 <p align="center">
-  <a href="https://obscvraa.github.io/"><img src="https://img.shields.io/badge/Acessar%20Writeups%20e%20Guias-8b2635?style=for-the-badge&amp;logoColor=white" height="28" alt="Acessar Writeups e Guias"></a>
-  <a href="https://obscvraa.github.io/arquivo/"><img src="https://img.shields.io/badge/Arquivo-8b2635?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="28" alt="Arquivo"></a>
+  <a href="https://obscvraa.github.io/"><img src="https://img.shields.io/badge/Acessar%20Writeups%20e%20Guias-8b2635?style=for-the-badge&amp;logoColor=white" height="28" alt="Writeups e Guias"></a>
 </p>
 
 <p align="center">
@@ -93,9 +86,9 @@ AWS (arquitetura, serviços, pricing e suporte) · IAM · Responsabilidade compa
 <h2 align="center">Certificados</h2>
 
 <p align="center">
-  <a href="https://www.credly.com/badges/dc705eeb-3aef-4f64-80e6-79e3333fc922/public_url"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" width="84" height="84" alt="AWS Academy — Cloud Foundations" title="AWS Academy — Cloud Foundations"></a>
-  <a href="https://www.credly.com/badges/e5ad1675-e3b0-4721-a391-dee4b72e7e79/public_url"><img src="https://images.credly.com/images/b1395248-483c-48cd-b40d-7fe93837c37d/linkedin_thumb_image.png" width="84" height="84" alt="Cisco Networking Academy — Learn-A-Thon 2023" title="Cisco Learn-A-Thon 2023"></a>
-  <a href="https://www.credly.com/badges/c815664d-6711-4c5d-bc78-c4487eb3cb00/public_url"><img src="https://images.credly.com/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/linkedin_thumb_CyberEssentials.png" width="84" height="84" alt="Cisco Cybersecurity Essentials" title="Cisco Cybersecurity Essentials"></a>
+  <a href="https://www.credly.com/badges/dc705eeb-3aef-4f64-80e6-79e3333fc922/public_url"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" width="84" height="80" alt="AWS Academy — Cloud Foundations" title="AWS Academy — Cloud Foundations"></a>
+  <a href="https://www.credly.com/badges/e5ad1675-e3b0-4721-a391-dee4b72e7e79/public_url"><img src="https://images.credly.com/images/b1395248-483c-48cd-b40d-7fe93837c37d/linkedin_thumb_image.png" width="84" height="80" alt="Cisco Networking Academy — Learn-A-Thon 2023" title="Cisco Learn-A-Thon 2023"></a>
+  <a href="https://www.credly.com/badges/c815664d-6711-4c5d-bc78-c4487eb3cb00/public_url"><img src="https://images.credly.com/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/linkedin_thumb_CyberEssentials.png" width="84" height="80" alt="Cisco Cybersecurity Essentials" title="Cisco Cybersecurity Essentials"></a>
 </p>
 
 <p align="center"><strong>Trilhas concluídas no TryHackMe</strong></p>
