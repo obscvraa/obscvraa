@@ -1,7 +1,10 @@
 <div align="center">
   <!-- PROFILE-BANNER:START -->
-  <img src="assets/images/brand/logo.webp" width="440" alt="OBSCVЯA">
-  <p><code>SOLVE ET COAGULA</code></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/profile-banner-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/profile-banner-light.webp">
+    <img src="assets/images/brand/profile-banner-dark.webp" width="100%" alt="OBSCVЯA — lua de sangue">
+  </picture>
   <!-- PROFILE-BANNER:END -->
   <p>
     <a href="https://obscvraa.github.io/"><img src="https://img.shields.io/badge/Notes-8b2635?style=flat-square&logo=githubpages&logoColor=white" height="22" alt="Notes"></a>
