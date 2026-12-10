@@ -59,6 +59,11 @@ def main() -> int:
     parser.add_argument('--feed', default=FEED, help='Published JSON endpoint or local JSON fixture')
     parser.add_argument('--readme', type=Path, default=Path(__file__).resolve().parents[1] / 'README.md')
     args = parser.parse_args()
+    # The profile now links to the complete Notes archive instead of embedding a latest table.
+    readme = args.readme.read_text(encoding='utf-8')
+    if START not in readme and END not in readme:
+        print('Latest posts section disabled; no update needed.')
+        return 0
     base = ROOT
     if args.feed.startswith('https://'):
         candidates = (FEED, LEGACY_FEED) if args.feed == FEED else (args.feed,)

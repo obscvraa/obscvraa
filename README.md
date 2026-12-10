@@ -1,103 +1,131 @@
 <div align="center">
+  <!-- PROFILE-BANNER:START -->
   <img src="assets/images/brand/logo.webp" width="440" alt="OBSCVЯA">
   <p><code>SOLVE ET COAGULA</code></p>
-  <a href="https://obscvraa.github.io/">Portfólio</a> &nbsp;·&nbsp;
-  <a href="https://tryhackme.com/p/probablyacat">TryHackMe</a> &nbsp;·&nbsp;
-  <a href="https://www.credly.com/users/jeh-ferreira">Certificações</a>
+  <!-- PROFILE-BANNER:END -->
+  <p>
+    <a href="https://obscvraa.github.io/"><img src="https://img.shields.io/badge/Notes-8b2635?style=flat-square&logo=githubpages&logoColor=white" height="22" alt="Notes"></a>
+    <a href="https://www.linkedin.com/in/jezer-ferreira/"><img src="https://img.shields.io/badge/LinkedIn-8b2635?style=flat-square&logo=linkedin&logoColor=white" height="22" alt="LinkedIn"></a>
+    <a href="https://tryhackme.com/p/probablyacat"><img src="https://img.shields.io/badge/TryHackMe-8b2635?style=flat-square&logo=tryhackme&logoColor=white" height="22" alt="TryHackMe"></a>
+    <a href="https://www.credly.com/users/jeh-ferreira"><img src="https://img.shields.io/badge/Credly-8b2635?style=flat-square&logo=credly&logoColor=white" height="22" alt="Credly"></a>
+  </p>
 </div>
 
-## Quem sou
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
 
-Tecnólogo em Segurança da Informação. Uso este espaço para registrar o que aprendo e reunir referências para consultar durante os estudos.
+## Sobre
 
-**Writeups:** minhas anotações e experiências em laboratórios, escritas por mim. **Guias:** material de consulta que desenvolvo com apoio de IA e pesquisa, para revisitar conceitos, técnicas e comandos.
+Graduado em Segurança da Informação pela FATEC.
 
-## Últimas publicações
+Uso este espaço para registrar o que aprendo em formato de writeups! O objetivo é melhorar o aprendizado e me ajudar em consultas futuras.
 
-<!-- LATEST:START -->
-<table>
-<tr><td><code>08.12.2026</code></td><td><a href="https://obscvraa.github.io/notes/include-mass-assignment-ssrf-lfi-smtp-log-poisoning-rce/"><strong>Include — Mass Assignment, SSRF, LFI e SMTP Log Poisoning até RCE</strong></a><br><sub>writeup · publicação no portfólio</sub></td></tr>
-<tr><td><code>30.11.2026</code></td><td><a href="https://obscvraa.github.io/notes/injectics-sqli-stacked-ssti-twig-rce/"><strong>Injectics — SQL Injection, Stacked SQLi e SSTI no Twig</strong></a><br><sub>writeup · publicação no portfólio</sub></td></tr>
-<tr><td><code>20.11.2026</code></td><td><a href="https://obscvraa.github.io/notes/seguranca-em-ia-llms-supply-chain-prompt-injection/"><strong>Guia: Segurança em LLMs</strong></a><br><sub>guia · publicação no portfólio</sub></td></tr>
-</table>
-<!-- LATEST:END -->
+Confira em [obscvraa.github.io](https://obscvraa.github.io/).
 
-[Ver todas as publicações ↗](https://obscvraa.github.io/arquivo/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
+
+## Notas
+
+[![Notes](https://img.shields.io/badge/Writeups%20e%20guias-8b2635?style=flat-square&logo=githubpages&logoColor=white)](https://obscvraa.github.io/) [![Arquivo](https://img.shields.io/badge/Arquivo-8b2635?style=flat-square&logo=github&logoColor=white)](https://obscvraa.github.io/arquivo/)
+
+Writeups de laboratórios, guias de estudo e referências técnicas. Os writeups são minhas próprias anotações; os guias são materiais de consulta desenvolvidos com apoio de pesquisa e IA.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
 
 ## Skills
 
-**Sistemas e automação**
+**Sistemas e automação** — Linux, Windows, Active Directory (noções), GPO, Python, Bash, PowerShell, Git, Docker.
 
 <p>
-  <img src="assets/linux.svg" width="40" height="40" alt="Linux" title="Linux">&nbsp;
-  <img src="assets/windows.svg" width="40" height="40" alt="Windows" title="Windows">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="40" height="40" alt="PowerShell" title="PowerShell">&nbsp;
-  <img src="assets/python.svg" width="40" height="40" alt="Python" title="Python">&nbsp;
-  <img src="assets/bash.svg" width="40" height="40" alt="Bash" title="Bash">&nbsp;
-  <img src="assets/git.svg" width="40" height="40" alt="Git" title="Git">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker">
+  <a href="https://www.kernel.org/"><img src="assets/linux.svg" width="32" height="32" alt="Linux" title="Linux"></a>
+  <a href="https://learn.microsoft.com/windows/"><img src="assets/windows.svg" width="32" height="32" alt="Windows" title="Windows"></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="32" height="32" alt="PowerShell" title="PowerShell"></a>
+  <a href="https://www.python.org/"><img src="assets/python.svg" width="32" height="32" alt="Python" title="Python"></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="assets/bash.svg" width="32" height="32" alt="Bash" title="Bash"></a>
+  <a href="https://git-scm.com/"><img src="assets/git.svg" width="32" height="32" alt="Git" title="Git"></a>
+  <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"></a>
 </p>
 
-**SOC, SIEM e análise de logs**
+**Blue Team / SOC** — Security analysis, SIEM, triagem de alertas, análise de logs, resposta inicial a incidentes, observabilidade, Sysmon, Volatility 3.
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" width="40" height="40" alt="Elastic" title="Elastic / Elasticsearch">&nbsp;
-  <img src="https://cdn.simpleicons.org/splunk/65A637" width="40" height="40" alt="Splunk" title="Splunk">&nbsp;
-  <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="40" height="40" alt="Wireshark" title="Wireshark">
+  <a href="https://www.elastic.co/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" width="32" height="32" alt="Elastic" title="Elastic"></a>
+  <a href="https://www.splunk.com/"><img src="https://cdn.simpleicons.org/splunk/65A637" width="32" height="32" alt="Splunk" title="Splunk"></a>
+  <a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="32" height="32" alt="Wireshark" title="Wireshark"></a>
+  <a href="https://grafana.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="32" height="32" alt="Grafana" title="Grafana"></a>
 </p>
 
-**Pentest e segurança web**
+**Red Team / Pentest** — Penetration testing em laboratório, segurança web, análise de vulnerabilidades, reconhecimento, autenticação e controle de acesso; Nmap, ffuf, Gobuster, Hydra, Hashcat, John the Ripper.
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="40" height="40" alt="Kali Linux" title="Kali Linux">&nbsp;
-  <img src="https://cdn.simpleicons.org/metasploit/1674B1" width="40" height="40" alt="Metasploit" title="Metasploit">&nbsp;
-  <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="40" height="40" alt="Burp Suite" title="Burp Suite">
+  <a href="https://www.kali.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="32" height="32" alt="Kali Linux" title="Kali Linux"></a>
+  <a href="https://portswigger.net/burp"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="32" height="32" alt="Burp Suite" title="Burp Suite"></a>
+  <a href="https://www.metasploit.com/"><img src="https://cdn.simpleicons.org/metasploit/1674B1" width="32" height="32" alt="Metasploit" title="Metasploit"></a>
 </p>
 
-**Conhecimentos e ferramentas**
+**IA e LLMs** — Inteligência artificial, segurança de LLMs, prompt injection, jailbreaks, supply chain de IA, desserialização insegura e SBOM.
 
-SOC · SIEM · Incident Response · Elastic · Splunk · Sysmon · Volatility 3 · Active Directory · Linux · Kali Linux · Nmap · Wireshark · Metasploit · Burp Suite · ffuf · Gobuster · Hydra · Hashcat · John the Ripper · OWASP · MITRE ATT&CK · GRC · ISO 27001/27002 · LGPD
+**Redes, infraestrutura e fundamentos de SI** — TCP/IP, DNS, DHCP, NAT, firewall, segmentação, hardening, criptografia, confidencialidade, integridade, disponibilidade e segurança de redes.
 
-**Segurança em IA e LLMs**
+**Cloud e governança** — AWS Architecture, AWS Cloud, AWS Core Services, AWS Pricing, AWS Support, IAM, responsabilidade compartilhada, gestão de riscos, compliance, LGPD, ISO 27001/27002, CIS Controls, OWASP e MITRE ATT&CK.
 
-Prompt injection · Jailbreaks · Testes de segurança em aplicações com LLMs · Supply chain de IA · Desserialização insegura (Pickle) · Fickling · ModelScan · pip-audit · Syft / SBOM
-
-**Prática em laboratórios**
-
-- **SOC / Blue Team:** triagem de alertas, análise de logs, tráfego de rede, eventos Windows/Linux e investigação inicial de incidentes.
-- **Pentest web e infraestrutura:** reconhecimento, enumeração, autenticação, SQL Injection, IDOR, SSRF, Command Injection, análise de sessões e escalonamento de privilégios.
-- **Active Directory / identidade:** enumeração autenticada, Kerberos, AS-REP Roasting, RBCD e controles de acesso.
-- **Sistemas / automação:** Linux, Windows, Python, Bash, PowerShell e scripts para análise e tarefas repetitivas.
-- **Segurança de IA:** avaliação de entradas maliciosas, jailbreaks e riscos em modelos, arquivos, dependências e integrações com LLMs.
-
-## Trilhas concluídas no TryHackMe
-
-| Learning path | Conclusão | Foco prático |
-| --- | :---: | --- |
-| [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) | 07/09/2026 | Monitoramento, análise de eventos, triagem e resposta inicial |
-| [Jr Penetration Tester](https://tryhackme.com/path/outline/jrpenetrationtester) | 16/11/2026 | Reconhecimento, pentest web, redes e exploração em laboratório |
-| [AI Security](https://tryhackme.com/path/outline/aisecurity) | 22/11/2026 | Prompt injection, jailbreaks, segurança de LLMs e supply chain de IA |
-
-## Labs e guias selecionados
-
-- **Exploração web / Linux:** [Operation Promotion](https://obscvraa.github.io/notes/operation-promotion-sqli-idor-rce-bcrypt-sudo-find/) · [Operation Coldstart](https://obscvraa.github.io/notes/operation-coldstart-ssrf-tar-wildcard-cron-root/) · [Silent Monitor](https://obscvraa.github.io/notes/silent-monitor-sqli-command-injection-keepass-root/)
-- **Reconhecimento / Active Directory:** [NexusCorp](https://obscvraa.github.io/notes/nexuscorp-do-recon-ao-root/) · [AD: Authenticated Enumeration](https://obscvraa.github.io/notes/ad-authenticated-enumeration/)
-- **Segurança de IA:** [Guia: Segurança em LLMs](https://obscvraa.github.io/notes/seguranca-em-ia-llms-supply-chain-prompt-injection/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
 
 ## Certificados
 
-<!-- CERTIFICADOS / Credly: duplique um <a>...</a>, alterando endereço, imagem e descrição. -->
 <p>
-  <a href="https://www.credly.com/badges/dc705eeb-3aef-4f64-80e6-79e3333fc922/public_url"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" width="96" alt="AWS Academy — Cloud Foundations" title="AWS Academy — Cloud Foundations"></a>&nbsp;
-  <a href="https://www.credly.com/badges/e5ad1675-e3b0-4721-a391-dee4b72e7e79/public_url"><img src="https://images.credly.com/images/b1395248-483c-48cd-b40d-7fe93837c37d/linkedin_thumb_image.png" width="96" alt="Cisco Networking Academy — Learn-A-Thon 2023" title="Cisco Learn-A-Thon 2023"></a>&nbsp;
-  <a href="https://www.credly.com/badges/c815664d-6711-4c5d-bc78-c4487eb3cb00/public_url"><img src="https://images.credly.com/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/linkedin_thumb_CyberEssentials.png" width="96" alt="Cisco Cybersecurity Essentials" title="Cisco Cybersecurity Essentials"></a>
+  <a href="https://www.credly.com/badges/dc705eeb-3aef-4f64-80e6-79e3333fc922/public_url"><img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" width="84" height="84" alt="AWS Academy — Cloud Foundations" title="AWS Academy — Cloud Foundations"></a>
+  <a href="https://www.credly.com/badges/e5ad1675-e3b0-4721-a391-dee4b72e7e79/public_url"><img src="https://images.credly.com/images/b1395248-483c-48cd-b40d-7fe93837c37d/linkedin_thumb_image.png" width="84" height="84" alt="Cisco Networking Academy — Learn-A-Thon 2023" title="Cisco Learn-A-Thon 2023"></a>
+  <a href="https://www.credly.com/badges/c815664d-6711-4c5d-bc78-c4487eb3cb00/public_url"><img src="https://images.credly.com/images/054913b2-e271-49a2-a1a4-9bf1c1f9a404/linkedin_thumb_CyberEssentials.png" width="84" height="84" alt="Cisco Cybersecurity Essentials" title="Cisco Cybersecurity Essentials"></a>
 </p>
+
+**Trilhas concluídas no TryHackMe**
+
+<p>
+  <a href="https://tryhackme.com/path/outline/soclevel1"><img src="https://img.shields.io/badge/SOC%20Level%201-26354a?style=flat-square&logo=tryhackme&logoColor=white" height="22" alt="SOC Level 1" title="Concluído em 07/09/2026"></a>
+  <a href="https://tryhackme.com/path/outline/jrpenetrationtester"><img src="https://img.shields.io/badge/Jr%20Penetration%20Tester-26354a?style=flat-square&logo=tryhackme&logoColor=white" height="22" alt="Jr Penetration Tester" title="Concluído em 16/11/2026"></a>
+  <a href="https://tryhackme.com/path/outline/aisecurity"><img src="https://img.shields.io/badge/AI%20Security-26354a?style=flat-square&logo=tryhackme&logoColor=white" height="22" alt="AI Security" title="Concluído em 22/11/2026"></a>
+</p>
+
+<sub>SOC Level 1 — 07/09/2026 · Jr Penetration Tester — 16/11/2026 · AI Security — 22/11/2026</sub>
+
+[Ver certificações no Credly](https://www.credly.com/users/jeh-ferreira) · [Ver perfil TryHackMe](https://tryhackme.com/p/probablyacat)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
+
+## Soft Skills
+
+Self-motivated · Pensamento analítico · Organização · Comunicação · Aprendizado contínuo · Adaptabilidade · Resolução de problemas · Responsabilidade no tratamento de informações.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/divider-light.svg">
+  <img src="assets/images/brand/divider-dark.svg" alt="" width="100%">
+</picture>
 
 ## TryHackMe
 
-<a href="https://tryhackme.com/p/probablyacat"><img src="assets/tryhackme-stats.svg" width="640" alt="TryHackMe probablyacat: Top 1% global, 220 rooms concluídas, 28 de 138 badges, 3 learning paths concluídos e Sapphire como maior liga alcançada"></a>
+<p align="center">
+  <a href="https://tryhackme.com/p/probablyacat"><img src="assets/tryhackme-stats.svg" width="640" alt="Estatísticas TryHackMe — probablyacat"></a>
+</p>
 
-
-<sub>[Ver perfil ↗](https://tryhackme.com/p/probablyacat)</sub>
-
-<!-- PLATAFORMAS: inclua aqui um link do Hack The Box quando o perfil público estiver disponível. -->
+<p align="center"><sub><a href="https://tryhackme.com/p/probablyacat">Ver perfil</a></sub></p>
