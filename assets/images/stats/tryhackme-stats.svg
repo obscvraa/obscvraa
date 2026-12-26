@@ -1,25 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" role="img" aria-labelledby="title desc">
-<title id="title">TryHackMe — probablyacat</title>
-<desc id="desc">Top 1% global; 220 rooms concluídas; 28 de 138 badges; 3 trilhas concluídas; Sapphire, maior liga alcançada. Dados de 22 de novembro de 2026.</desc>
-<rect x="1" y="1" width="638" height="198" rx="16" fill="#0d1117" stroke="#26333d"/>
-<path d="M28 33l8 7-8 7m15 0h10" fill="none" stroke="#e54859" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="68" y="46" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" fill="#e6edf3">TryHackMe</text>
-<text x="610" y="45" text-anchor="end" font-family="Consolas,monospace" font-size="14" fill="#96a5b3">probablyacat</text>
-<path d="M28 67h584" stroke="#26333d"/>
-<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
-<g fill="#e6edf3" font-size="30" font-weight="600">
-<text x="96" y="119">1%</text>
-<text x="242" y="119">220</text>
-<text x="391" y="119">28/138</text>
-<text x="545" y="119">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="196" viewBox="0 0 640 196" role="img"><title>TryHackMe — probablyacat</title><desc>Top 1% global; 220 rooms concluídas; 28 de 138 badges; 3 trilhas concluídas; Sapphire, maior liga alcançada. Dados de 22 de novembro de 2026.</desc><rect x="1" y="1" width="638" height="194" rx="9" fill="#130b0e" stroke="#79303a"/>
+<path d="M28 28l8 7-8 7m15 0h10" fill="none" stroke="#e05a68" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="68" y="42" font-family="Arial,sans-serif" font-size="20" font-weight="600" fill="#f7e9eb">TryHackMe</text>
+<text x="610" y="41" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#c1a9ae">probablyacat</text>
+<path d="M28 62h584" stroke="#51242c"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#f7e9eb" font-size="28" font-weight="600"><text x="96" y="115">1%</text><text x="242" y="115">220</text><text x="391" y="115">28/138</text><text x="545" y="115">3</text></g>
+<g fill="#f1838d" font-size="14"><text x="96" y="140">Top global</text><text x="242" y="140">Rooms</text><text x="391" y="140">Badges</text><text x="545" y="140">Trilhas</text></g>
 </g>
-<g fill="#e54859" font-size="14">
-<text x="96" y="146">Top global</text>
-<text x="242" y="146">Rooms</text>
-<text x="391" y="146">Badges</text>
-<text x="545" y="146">Paths</text>
-</g>
-</g>
-<path d="M28 161h584" stroke="#26333d"/>
-<text x="320" y="185" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#96a5b3">Sapphire (maior liga alcançada) · 22.11.2026</text>
-</svg>
+<path d="M28 154h584" stroke="#51242c"/>
+<text x="320" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#c1a9ae">Sapphire (maior liga alcançada) · 22.11.2026</text></svg>
