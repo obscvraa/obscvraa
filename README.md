@@ -1,10 +1,6 @@
 <div align="center">
   <!-- PROFILE-BANNER:START -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/images/brand/profile-banner-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/images/brand/profile-banner-light.webp">
-    <img src="assets/images/brand/profile-banner-dark.webp" width="100%" alt="OBSCVЯA — lua de sangue">
-  </picture>
+  <img src="assets/images/brand/banner.webp" width="400" alt="OBSCVЯA — lua de sangue">
   <!-- PROFILE-BANNER:END -->
 </div>
 
@@ -51,12 +47,12 @@ Registro o que aprendo para consolidar meus conhecimentos e facilitar consultas 
   <a href="https://www.kali.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="32" height="32" alt="Kali Linux" title="Kali Linux"></a>
   <a href="https://portswigger.net/burp"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="32" height="32" alt="Burp Suite" title="Burp Suite"></a>
   <a href="https://www.metasploit.com/"><img src="https://cdn.simpleicons.org/metasploit/1674B1" width="32" height="32" alt="Metasploit" title="Metasploit"></a>
-  <a href="https://www.kernel.org/"><img src="assets/linux.svg" width="32" height="32" alt="Linux" title="Linux"></a>
-  <a href="https://learn.microsoft.com/windows/"><img src="assets/windows.svg" width="32" height="32" alt="Windows" title="Windows"></a>
-  <a href="https://www.python.org/"><img src="assets/python.svg" width="32" height="32" alt="Python" title="Python"></a>
+  <a href="https://www.kernel.org/"><img src="assets/images/skills/linux.svg" width="32" height="32" alt="Linux" title="Linux"></a>
+  <a href="https://learn.microsoft.com/windows/"><img src="assets/images/skills/windows.svg" width="32" height="32" alt="Windows" title="Windows"></a>
+  <a href="https://www.python.org/"><img src="assets/images/skills/python.svg" width="32" height="32" alt="Python" title="Python"></a>
   <a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="32" height="32" alt="PowerShell" title="PowerShell"></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="assets/bash.svg" width="32" height="32" alt="Bash" title="Bash"></a>
-  <a href="https://git-scm.com/"><img src="assets/git.svg" width="32" height="32" alt="Git" title="Git"></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="assets/images/skills/bash.svg" width="32" height="32" alt="Bash" title="Bash"></a>
+  <a href="https://git-scm.com/"><img src="assets/images/skills/git.svg" width="32" height="32" alt="Git" title="Git"></a>
   <a href="https://www.docker.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" title="Docker"></a>
 </p>
 
@@ -126,7 +122,7 @@ AWS (arquitetura, serviços, pricing e suporte) · IAM · Responsabilidade compa
 <h2 align="center">TryHackMe</h2>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/probablyacat"><img src="assets/tryhackme-stats.svg" width="640" alt="Estatísticas TryHackMe — probablyacat"></a>
+  <a href="https://tryhackme.com/p/probablyacat"><img src="assets/images/stats/tryhackme-stats.svg" width="640" alt="Estatísticas TryHackMe — probablyacat"></a>
 </p>
 
 <p align="center"><sub><a href="https://tryhackme.com/p/probablyacat">Ver perfil</a></sub></p>
