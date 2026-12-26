@@ -1,6 +1,6 @@
 <div align="center">
   <!-- PROFILE-BANNER:START -->
-  <img src="assets/images/brand/banner.webp" width="400" alt="OBSCVЯA — lua de sangue">
+  <img src="assets/images/brand/banner.webp" width="100%" alt="OBSCVЯA — lua de sangue">
   <!-- PROFILE-BANNER:END -->
 </div>
 
